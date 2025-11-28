@@ -3,7 +3,7 @@
 <h2 align="center">Hey, there! 👋</h2>
 
 <p align="center">
-  I'm Alan.<br/> Frontend Development Lead<br/>
+  I'm Alan.<br/> Frontend Architect • Development Lead<br/>
   10+ years in JS dev
   <br/><br/>
   Architecting <strong>top-notch UI</strong> with React, Next.js, Tailwind, Ionic<br/>
