@@ -4,7 +4,7 @@
 
 <p align="center">
   I'm Alan.<br/> Frontend Architect • Development Lead<br/>
-  10+ years in JS dev
+  15+ years in JS dev
   <br/><br/>
   Architecting <strong>top-notch UI</strong> with React, Next.js, Tailwind, Ionic<br/>
   Innovative leader. 🚀
