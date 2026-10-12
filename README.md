@@ -6,7 +6,7 @@
   I'm Alan.<br/> Frontend Architect • Development Lead<br/>
   15+ years in JS dev
   <br/><br/>
-  Architecting <strong>top-notch UI</strong> with React, Next.js, Tailwind, Ionic<br/>
+  Architecting <strong>top-notch UI</strong> with React, Next.js, Tailwind, React Native/Expo, Ionic<br/>
   Innovative leader. 🚀
   <br/>
   <code>#FrontendDev</code> 🧙‍♂️
