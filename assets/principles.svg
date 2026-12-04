@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="210" viewBox="0 0 1280 210" role="img" aria-label="UI architecture: structure first, pixels second. User-first: the interface is the product. Design systems: build once, use everywhere. Performance: speed is a feature.">
+<style>.c{animation:f 6s ease-in-out infinite}@keyframes f{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}@media (prefers-reduced-motion:reduce){.c{animation:none}}</style>
+<g class="c" style="animation-delay:0.0s">
+<rect x="0.5" y="8.5" width="304" height="193" rx="18" fill="#0b0b10" stroke="#27272a"/>
+<rect x="24" y="32" width="64" height="64" rx="16" fill="#818cf8" fill-opacity=".12" stroke="#818cf8" stroke-opacity=".4"/>
+<g transform="translate(32 40)"><path d="M24 8 4 18l20 10 20-10z" fill="#818cf8" fill-opacity=".25" stroke="#818cf8" stroke-width="2.5" stroke-linejoin="round"/><path d="M4 26l20 10 20-10M4 34l20 10 20-10" fill="none" stroke="#818cf8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="24" y="140" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#fafafa">UI architecture</text>
+<text x="24" y="170" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#a1a1aa">Structure first, pixels second</text>
+</g>
+<g class="c" style="animation-delay:-1.5s">
+<rect x="325.5" y="8.5" width="304" height="193" rx="18" fill="#0b0b10" stroke="#27272a"/>
+<rect x="349" y="32" width="64" height="64" rx="16" fill="#e879f9" fill-opacity=".12" stroke="#e879f9" stroke-opacity=".4"/>
+<g transform="translate(357 40)"><circle cx="24" cy="16" r="8" fill="#e879f9" fill-opacity=".25" stroke="#e879f9" stroke-width="2.5"/><path d="M8 42c2-9 8-13 16-13s14 4 16 13" fill="none" stroke="#e879f9" stroke-width="2.5" stroke-linecap="round"/></g>
+<text x="349" y="140" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#fafafa">User-first</text>
+<text x="349" y="170" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#a1a1aa">The interface is the product</text>
+</g>
+<g class="c" style="animation-delay:-3.0s">
+<rect x="650.5" y="8.5" width="304" height="193" rx="18" fill="#0b0b10" stroke="#27272a"/>
+<rect x="674" y="32" width="64" height="64" rx="16" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".4"/>
+<g transform="translate(682 40)"><rect x="5" y="5" width="16" height="16" rx="4" fill="#22d3ee"/><rect x="27" y="5" width="16" height="16" rx="8" fill="none" stroke="#22d3ee" stroke-width="2.5"/><rect x="5" y="27" width="16" height="16" rx="4" fill="none" stroke="#22d3ee" stroke-width="2.5"/><rect x="27" y="27" width="16" height="16" rx="4" fill="#22d3ee" fill-opacity=".35"/></g>
+<text x="674" y="140" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#fafafa">Design systems</text>
+<text x="674" y="170" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#a1a1aa">Build once, use everywhere</text>
+</g>
+<g class="c" style="animation-delay:-4.5s">
+<rect x="975.5" y="8.5" width="304" height="193" rx="18" fill="#0b0b10" stroke="#27272a"/>
+<rect x="999" y="32" width="64" height="64" rx="16" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-opacity=".4"/>
+<g transform="translate(1007 40)"><path d="M27 4 9 27h13l-3 17 18-24H24z" fill="#fbbf24" fill-opacity=".3" stroke="#fbbf24" stroke-width="2.5" stroke-linejoin="round"/></g>
+<text x="999" y="140" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="#fafafa">Performance</text>
+<text x="999" y="170" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#a1a1aa">Speed is a feature</text>
+</g>
+</svg>

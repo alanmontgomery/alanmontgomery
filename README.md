@@ -17,15 +17,9 @@
   <b>design systems</b>, <b>performance</b> and <b>architecture that still makes sense a year later.</b>
 </p>
 
-```ts
-const alan = {
-  role: "Frontend Architect @ UsedCarsNI",
-  based: "Belfast, Northern Ireland",
-  shipping: "for the web since 2014",
-  obsessions: ["design systems", "performance", "user-first UI"],
-  sideQuest: "🗡️ an isometric fantasy RPG — more soon",
-};
-```
+<img src="./assets/glance.svg" alt="Frontend Architect at UsedCarsNI · Shipping since 2014 · Based in Belfast · Focus: design systems and performance" width="100%" />
+
+<br/>
 
 <img src="./assets/career.svg" alt="Career: Idox 2014–2024 (Placement Developer → Software Technical Lead → Mobile Team Lead → Frontend Development Lead), UsedCarsNI 2024–now (Frontend Development Lead → Frontend Architect)" width="100%" />
 
@@ -47,24 +41,8 @@ const alan = {
 <img src="./assets/stack/vercel.svg" width="64" alt="Vercel" /> <img src="./assets/stack/docker.svg" width="64" alt="Docker" /> <img src="./assets/stack/stripe.svg" width="64" alt="Stripe" /> <img src="./assets/stack/firebase.svg" width="64" alt="Firebase" /> <img src="./assets/stack/npm.svg" width="64" alt="npm workspaces" />
 
 ## 🧭 How I think about frontends
-<sub>Click to open</sub>
 
-<details>
-<summary><b>UI architecture</b>: structure first, pixels second</summary>
-<br/>Clear boundaries between data, state and presentation, so a codebase can grow without everything touching everything.
-</details>
-<details>
-<summary><b>User-first design</b>: the interface is the product</summary>
-<br/>Every decision gets judged by how it feels to the person using it, not how clever it looks in a PR.
-</details>
-<details>
-<summary><b>Design systems</b>: build it once, use it everywhere</summary>
-<br/>Tokens, accessible components and docs that let a whole team ship consistent UI quickly.
-</details>
-<details>
-<summary><b>Performance</b>: speed is a feature</summary>
-<br/>Budgets, measurement and shipping less JavaScript. Fast is the default, not a later ticket.
-</details>
+<img src="./assets/principles.svg" alt="UI architecture: structure first, pixels second · User-first: the interface is the product · Design systems: build once, use everywhere · Performance: speed is a feature" width="100%" />
 
 ## 💬 Ask me about
 
