@@ -3,23 +3,27 @@
 </a>
 
 <p align="center">
-  <a href="https://alanmontgomery.co.uk"><img alt="Website" src="https://img.shields.io/badge/alanmontgomery.co.uk-18181b?style=flat-square&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/alan93"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://twitter.com/intent/follow?screen_name=93alan"><img alt="X" src="https://img.shields.io/badge/@93alan-18181b?style=flat-square&logo=x&logoColor=white" /></a>
-  <a href="https://youtube.com/alanmontgomery?sub_confirmation=1"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-18181b?style=flat-square&logo=youtube&logoColor=white" /></a>
-  <a href="mailto:hello@alanmontgomery.co.uk"><img alt="Email" src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=maildotru&logoColor=white" /></a>
+  <a href="https://alanmontgomery.co.uk"><img alt="Website" src="https://img.shields.io/badge/alanmontgomery.co.uk-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/alan93"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/intent/follow?screen_name=93alan"><img alt="X" src="https://img.shields.io/badge/@93alan-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="mailto:hello@alanmontgomery.co.uk"><img alt="Email" src="https://img.shields.io/badge/Say_hello-22d3ee?style=for-the-badge&logo=maildotru&logoColor=0b0b10" /></a>
 </p>
 
-### Good frontends are designed, not just built.
+<h3 align="center">Good frontends are designed, not just built.</h3>
 
-I'm a **Frontend Architect** in Belfast with 15+ years of shipping for the web. I care about the parts users feel and teams rely on: design systems, performance and architecture that still makes sense a year later.
+<p align="center">
+  I'm a <b>Frontend Architect</b> at <a href="https://www.usedcarsni.com">UsedCarsNI</a>, modernising the platform with React, Next.js and Tailwind<br/>
+  and architecting new products end to end. I care about the parts users feel and teams rely on:<br/>
+  <b>design systems</b>, <b>performance</b> and <b>architecture that still makes sense a year later.</b>
+</p>
 
-- 🏗️ **Now:** Frontend Architect at [UsedCarsNI](https://www.usedcarsni.com), modernising the platform with React, Next.js and Tailwind and architecting new products end to end
-- 📱 **Before:** a decade at Idox, from graduate developer to Mobile Team Lead and Frontend Development Lead
-- 🧪 **On the side:** freelance products, [Ionic React Hub](https://ionicreacthub.com), and building in public on [YouTube](https://youtube.com/alanmontgomery)
-- 💬 **Ask me about:** design systems, frontend architecture reviews, Next.js, React Native/Expo apps, leading frontend teams
+<br/>
 
-### What I build with
+<img src="./assets/career.svg" alt="Career: Idox 2014–2024 (Placement Developer → Software Technical Lead → Mobile Team Lead → Frontend Development Lead), UsedCarsNI 2024–now (Frontend Development Lead → Frontend Architect)" width="100%" />
+
+<br/>
+
+## ⚡ What I build with
 <sub>Web, mobile and everything underneath</sub>
 
 **Web**<br/>
@@ -34,9 +38,16 @@ I'm a **Frontend Architect** in Belfast with 15+ years of shipping for the web. 
 **Shipping**<br/>
 <img src="./assets/stack/vercel.svg" width="64" alt="Vercel" /> <img src="./assets/stack/docker.svg" width="64" alt="Docker" /> <img src="./assets/stack/stripe.svg" width="64" alt="Stripe" /> <img src="./assets/stack/firebase.svg" width="64" alt="Firebase" /> <img src="./assets/stack/npm.svg" width="64" alt="npm workspaces" />
 
-<sub>Plenty of Ionic + Capacitor in the past, too.</sub>
+## 💬 Ask me about
 
-> *"I have never worked with such an exceptional frontend developer."*
-> Chris Miskelly, UX Designer, UsedCarsNI
+**Design systems** · **Frontend architecture reviews** · **Next.js & React** · **React Native / Expo apps** · **Leading frontend teams**
 
-<sub>More on my work, career and the tools I use at **[alanmontgomery.co.uk](https://alanmontgomery.co.uk)** →</sub>
+## 🗣️ Kind words
+
+<img src="./assets/testimonials.svg" alt="“I have never worked with such an exceptional frontend developer.” — Chris Miskelly, UX Designer, UsedCarsNI. “A front-end developer who genuinely understands design.” — David Gibson, Lead Product Designer, Idox" width="100%" />
+
+<br/><br/>
+
+<p align="center">
+  <a href="https://alanmontgomery.co.uk"><b>alanmontgomery.co.uk</b></a> · career, field notes, the tools I use, and a tiny live design system to poke at →
+</p>

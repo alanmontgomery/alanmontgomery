@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="230" viewBox="0 0 1280 230" role="img" aria-label="Career: Idox 2014 to 2024, UsedCarsNI 2024 to now, currently Frontend Architect">
+<defs><linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#3f3f46"/><stop offset="0.6" stop-color="#818cf8"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<style>.pulse{animation:p 2.2s ease-out infinite;transform-origin:center;transform-box:fill-box}@keyframes p{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style></defs>
+<rect width="1280" height="230" rx="20" fill="#0b0b10"/>
+<text x="40" y="44" font-family="'Geist Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="13" fill="#71717a" letter-spacing="2">CAREER · 15+ YEARS SHIPPING FOR THE WEB</text>
+<rect x="110" y="94" width="1060" height="4" rx="2" fill="url(#line)"/>
+<circle cx="110.0" cy="96" r="7" fill="#0b0b10" stroke="#52525b" stroke-width="3"/>
+<text x="110.0" y="138" text-anchor="middle" font-family="'Geist Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#a1a1aa">2014</text>
+<text x="110.0" y="164" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#d4d4d8">Placement Developer</text>
+<text x="110.0" y="186" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#71717a">Idox</text>
+<circle cx="322.0" cy="96" r="7" fill="#0b0b10" stroke="#52525b" stroke-width="3"/>
+<text x="322.0" y="138" text-anchor="middle" font-family="'Geist Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#a1a1aa">2016</text>
+<text x="322.0" y="164" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#d4d4d8">Software Technical Lead</text>
+<text x="322.0" y="186" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#71717a">Idox</text>
+<circle cx="534.0" cy="96" r="7" fill="#0b0b10" stroke="#52525b" stroke-width="3"/>
+<text x="534.0" y="138" text-anchor="middle" font-family="'Geist Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#a1a1aa">2019</text>
+<text x="534.0" y="164" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#d4d4d8">Mobile Team Lead</text>
+<text x="534.0" y="186" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#71717a">Idox</text>
+<circle cx="746.0" cy="96" r="7" fill="#0b0b10" stroke="#818cf8" stroke-width="3"/>
+<text x="746.0" y="138" text-anchor="middle" font-family="'Geist Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#a1a1aa">2022</text>
+<text x="746.0" y="164" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#d4d4d8">Frontend Dev Lead</text>
+<text x="746.0" y="186" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#71717a">Idox</text>
+<circle cx="958.0" cy="96" r="7" fill="#0b0b10" stroke="#818cf8" stroke-width="3"/>
+<text x="958.0" y="138" text-anchor="middle" font-family="'Geist Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#a1a1aa">2024</text>
+<text x="958.0" y="164" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#d4d4d8">Frontend Dev Lead</text>
+<text x="958.0" y="186" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#71717a">UsedCarsNI</text>
+<circle class="pulse" cx="1170.0" cy="96" r="10" fill="#22d3ee"/>
+<circle cx="1170.0" cy="96" r="10" fill="#22d3ee" stroke="#0b0b10" stroke-width="3"/>
+<text x="1170.0" y="138" text-anchor="middle" font-family="'Geist Mono','JetBrains Mono',Menlo,Consolas,monospace" font-size="14" fill="#22d3ee">2025</text>
+<text x="1170.0" y="164" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="800" fill="#fafafa">Frontend Architect</text>
+<text x="1170.0" y="186" text-anchor="middle" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#a5b4fc">UsedCarsNI · now</text>
+</svg>

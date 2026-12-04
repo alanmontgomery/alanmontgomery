@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="200" viewBox="0 0 1280 200" role="img" aria-label="Testimonials from Chris Miskelly and David Gibson">
+<rect x="0.5" y="0.5" width="629" height="199" rx="20" fill="#0b0b10" stroke="#27272a"/>
+<rect x="24" y="40" width="4" height="120" rx="2" fill="#818cf8"/>
+<text x="40" y="78" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="800" fill="#818cf8" opacity="0.5">“</text>
+<text x="80" y="78" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fafafa">
+<tspan x="80" dy="0">I have never worked with such an exceptional</tspan>
+<tspan x="80" dy="30">frontend developer.</tspan>
+</text>
+<text x="80" y="160" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#818cf8">Chris Miskelly <tspan fill="#71717a" font-weight="400">· UX Designer, UsedCarsNI</tspan></text>
+<rect x="650.5" y="0.5" width="629" height="199" rx="20" fill="#0b0b10" stroke="#27272a"/>
+<rect x="674" y="40" width="4" height="120" rx="2" fill="#22d3ee"/>
+<text x="690" y="78" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="64" font-weight="800" fill="#22d3ee" opacity="0.5">“</text>
+<text x="730" y="78" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#fafafa">
+<tspan x="730" dy="0">A front-end developer who genuinely</tspan>
+<tspan x="730" dy="30">understands design.</tspan>
+</text>
+<text x="730" y="160" font-family="'Geist','Inter',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#22d3ee">David Gibson <tspan fill="#71717a" font-weight="400">· Lead Product Designer, Idox</tspan></text>
+</svg>
