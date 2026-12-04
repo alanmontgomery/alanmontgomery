@@ -1,116 +1,42 @@
-![Alan Montgomery](https://i.imgur.com/ARel8Gc.jpeg)
-
-<h2 align="center">Hey, there! 👋</h2>
-
-<p align="center">
-  I'm Alan.<br/> Frontend Architect • Development Lead<br/>
-  15+ years in JS dev
-  <br/><br/>
-  Architecting <strong>top-notch UI</strong> with React, Next.js, Tailwind, React Native/Expo, Ionic<br/>
-  Innovative leader. 🚀
-  <br/>
-  <code>#FrontendDev</code> 🧙‍♂️
-  <br />  
-</p>
-
-<hr />
+<a href="https://alanmontgomery.co.uk">
+  <img src="./assets/banner.svg" alt="Alan Montgomery — I build interfaces that scale." width="100%" />
+</a>
 
 <p align="center">
-  <a href="https://twitter.com/intent/user?screen_name=93alan">
-    <img alt="93alan Twitter Follow" src="https://img.shields.io/twitter/follow/93alan?color=3578e5&label=Twitter&logoColor=3578e5&style=for-the-badge&logo=Twitter">
-  </a>
-  <a href="https://youtube.com/alanmontgomery?sub_confirmation=1">
-    <img alt="YouTube Channel Subscribers" src="https://img.shields.io/youtube/channel/subscribers/UCZm616WEhxNaysg3tRoZ96w?label=Youtube&logoColor=FFFFFF&style=for-the-badge&logo=Youtube">
-  </a>
-  
-  <a href="https://youtube.com/alanmontgomery?sub_confirmation=1">
-    <img alt="GitHub User's stars" src="https://img.shields.io/github/stars/alanmontgomery?color=FFFFFF&label=GITHUB&style=for-the-badge&logo=Github">
-  </a>
+  <a href="https://alanmontgomery.co.uk"><img alt="Website" src="https://img.shields.io/badge/alanmontgomery.co.uk-18181b?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/alan93"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-18181b?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://twitter.com/intent/follow?screen_name=93alan"><img alt="X" src="https://img.shields.io/badge/@93alan-18181b?style=flat-square&logo=x&logoColor=white" /></a>
+  <a href="https://youtube.com/alanmontgomery?sub_confirmation=1"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-18181b?style=flat-square&logo=youtube&logoColor=white" /></a>
+  <a href="mailto:hello@alanmontgomery.co.uk"><img alt="Email" src="https://img.shields.io/badge/Email-18181b?style=flat-square&logo=maildotru&logoColor=white" /></a>
 </p>
 
-## 🌌 The Vision
+### Good frontends are designed, not just built.
 
-Imagine a digital landscape where performance meets poetry, where every interaction is an experience, and where innovation knows no bounds. This is where technology transcends code to become art.
+I'm a **Frontend Architect** in Belfast with 15+ years of shipping for the web. I care about the parts users feel and teams rely on: design systems, performance and architecture that still makes sense a year later.
 
-## 🎭 The Architect's Canvas
+- 🏗️ **Now:** Frontend Architect at [UsedCarsNI](https://www.usedcarsni.com), modernising the platform with React, Next.js and Tailwind and architecting new products end to end
+- 📱 **Before:** a decade at Idox, from graduate developer to Mobile Team Lead and Frontend Development Lead
+- 🧪 **On the side:** freelance products, [Ionic React Hub](https://ionicreacthub.com), and building in public on [YouTube](https://youtube.com/alanmontgomery)
+- 💬 **Ask me about:** design systems, frontend architecture reviews, Next.js, React Native/Expo apps, leading frontend teams
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="400">
-        <h3>🎨 Design Philosophy</h3>
-        <p><em>"Where intuition meets innovation, and simplicity dances with sophistication."</em></p>
-      </td>
-      <td align="center" width="400">
-        <h3>🔮 Technical Mastery</h3>
-        <p><em>"Crafting tomorrow's solutions with today's technology, always one step ahead."</em></p>
-      </td>
-    </tr>
-  </table>
-</div>
+### What I build with
+<sub>Web, mobile and everything underneath</sub>
 
-## 🏛️ Current Endeavors
+**Web**<br/>
+<img src="./assets/stack/nextjs.svg" width="64" alt="Next.js" /> <img src="./assets/stack/react.svg" width="64" alt="React" /> <img src="./assets/stack/typescript.svg" width="64" alt="TypeScript" /> <img src="./assets/stack/tailwind.svg" width="64" alt="Tailwind CSS" /> <img src="./assets/stack/javascript.svg" width="64" alt="JavaScript" />
 
-<p align="center">
-  💼 <strong>Frontend Development Lead</strong> @ UsedCarsNI
-  <br /><br />
-  <img alt="UsedCarsNI" src="https://image.usedcarsni.com/logo/1/000/000/000/001/171135472420af6910ae.png" height="20%" width="20%" />
-  <br />
-  <a href="https://git.ucni.it/alan" target="_blank">View my work gitlab contributions &rarr;</a>
-</p>
+**Mobile**<br/>
+<img src="./assets/stack/react-native.svg" width="64" alt="React Native" /> <img src="./assets/stack/expo.svg" width="64" alt="Expo" /> <img src="./assets/stack/pwa.svg" width="64" alt="PWA" />
 
-<h4 align="center">Here are some things I spend time on 👇</h4>
+**Backend & data**<br/>
+<img src="./assets/stack/nodejs.svg" width="64" alt="Node.js" /> <img src="./assets/stack/php.svg" width="64" alt="PHP" /> <img src="./assets/stack/laravel.svg" width="64" alt="Laravel" /> <img src="./assets/stack/postgres.svg" width="64" alt="PostgreSQL" /> <img src="./assets/stack/prisma.svg" width="64" alt="Prisma" /> <img src="./assets/stack/neon.svg" width="64" alt="Neon" /> <img src="./assets/stack/strapi.svg" width="64" alt="Strapi" />
 
-<p align="center">
-  <a href="https://ionicreacthub.com">
-    <img width="49%" src="https://i.imgur.com/1LTXVk3.png" alt="Ionic React Hub - A collection of Ionic React Mobile App UI, Components and Resources" />
-  </a>
-  <a href="https://youtube.com/alanmontgomery?sub_confirmation=1">
-    <img width="49%" src="https://i.imgur.com/tD63VDA.png" alt="Alan Montgomery YouTube" />
-  </a>
-</p>
+**Shipping**<br/>
+<img src="./assets/stack/vercel.svg" width="64" alt="Vercel" /> <img src="./assets/stack/docker.svg" width="64" alt="Docker" /> <img src="./assets/stack/stripe.svg" width="64" alt="Stripe" /> <img src="./assets/stack/firebase.svg" width="64" alt="Firebase" /> <img src="./assets/stack/npm.svg" width="64" alt="npm workspaces" />
 
-<p align="center">
-  <a href="https://twitter.com/intent/user?screen_name=93alan">
-    <img width="49%" src="https://i.imgur.com/GfWZaMi.png" alt="93alan Twitter" />
-  </a>
-</p>
+<sub>Plenty of Ionic + Capacitor in the past, too.</sub>
 
-## 🧙‍♂️ Skillset
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,javascript,tailwind,nodejs,prisma,postgres,php,github,gitlab,docker,git,nginx,npm,pnpm" />
-</p>
+> *"I have never worked with such an exceptional frontend developer."*
+> Chris Miskelly, UX Designer, UsedCarsNI
 
-## 💡 Knowledge Arsenal
-
-<div align="center">
-
-```mermaid
-mindmap
-  root((Tech Stack))
-    Frontend
-      Javascript
-      React
-      Next.js
-      Auth.js
-    Mobile
-      Ionic
-      Capacitor
-      PWA
-    Database
-      Prisma
-      Postgesql
-    Design
-      CSS
-      Tailwind
-      UI/UX
-      Figma
-    Architecture
-      Performance
-      Scalability
-      Best Practices
-```
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" width="100%" />
+<sub>More on my work, career and the tools I use at **[alanmontgomery.co.uk](https://alanmontgomery.co.uk)** →</sub>
