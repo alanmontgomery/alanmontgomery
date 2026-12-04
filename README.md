@@ -17,7 +17,15 @@
   <b>design systems</b>, <b>performance</b> and <b>architecture that still makes sense a year later.</b>
 </p>
 
-<br/>
+```ts
+const alan = {
+  role: "Frontend Architect @ UsedCarsNI",
+  based: "Belfast, Northern Ireland",
+  shipping: "for the web since 2014",
+  obsessions: ["design systems", "performance", "user-first UI"],
+  sideQuest: "🗡️ an isometric fantasy RPG — more soon",
+};
+```
 
 <img src="./assets/career.svg" alt="Career: Idox 2014–2024 (Placement Developer → Software Technical Lead → Mobile Team Lead → Frontend Development Lead), UsedCarsNI 2024–now (Frontend Development Lead → Frontend Architect)" width="100%" />
 
@@ -38,6 +46,26 @@
 **Shipping**<br/>
 <img src="./assets/stack/vercel.svg" width="64" alt="Vercel" /> <img src="./assets/stack/docker.svg" width="64" alt="Docker" /> <img src="./assets/stack/stripe.svg" width="64" alt="Stripe" /> <img src="./assets/stack/firebase.svg" width="64" alt="Firebase" /> <img src="./assets/stack/npm.svg" width="64" alt="npm workspaces" />
 
+## 🧭 How I think about frontends
+<sub>Click to open</sub>
+
+<details>
+<summary><b>UI architecture</b>: structure first, pixels second</summary>
+<br/>Clear boundaries between data, state and presentation, so a codebase can grow without everything touching everything.
+</details>
+<details>
+<summary><b>User-first design</b>: the interface is the product</summary>
+<br/>Every decision gets judged by how it feels to the person using it, not how clever it looks in a PR.
+</details>
+<details>
+<summary><b>Design systems</b>: build it once, use it everywhere</summary>
+<br/>Tokens, accessible components and docs that let a whole team ship consistent UI quickly.
+</details>
+<details>
+<summary><b>Performance</b>: speed is a feature</summary>
+<br/>Budgets, measurement and shipping less JavaScript. Fast is the default, not a later ticket.
+</details>
+
 ## 💬 Ask me about
 
 **Design systems** · **Frontend architecture reviews** · **Next.js & React** · **React Native / Expo apps** · **Leading frontend teams**
@@ -50,4 +78,10 @@
 
 <p align="center">
   <a href="https://alanmontgomery.co.uk"><b>alanmontgomery.co.uk</b></a> · career, field notes, the tools I use, and a tiny live design system to poke at →
+</p>
+
+<p align="center">
+  <sub>From the archive:</sub><br/>
+  <a href="https://youtube.com/alanmontgomery"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-27272a?style=flat-square&logo=youtube&logoColor=FF0000" /></a>
+  <a href="https://ionicreacthub.com"><img alt="Ionic React Hub" src="https://img.shields.io/badge/Ionic_React_Hub-27272a?style=flat-square&logo=ionic&logoColor=3880FF" /></a>
 </p>
